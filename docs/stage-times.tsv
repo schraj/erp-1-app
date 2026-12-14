@@ -1,0 +1,8 @@
+stage	build_min	ci_wait_min	review_min	parity_min	operator_wait_min	other_min
+1 workspace	~5	0	0	0	0	0
+2 doc-ingest + kb-bootstrap	~21	0	0	0	0	0
+3.1 reconcile	~40	0	0	0	0	~70 publish pacing (GitHub's hourly limit; overlapped with 3.2-3.4)
+3.2 story review	~45	0	~30	0	0	0
+3.3 quality requirements	~20	0	0	0	0	0
+3.4 classes	~25	0	~20	0	0	0
+3.5 requirements page	~5	0	0	0	0	0
