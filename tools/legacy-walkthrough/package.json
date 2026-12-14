@@ -1,0 +1,17 @@
+{
+  "name": "legacy-walkthrough",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Creates the accounts and records the domain briefing's walkthroughs use, on a running copy of the legacy application, through its own pages.",
+  "license": "GPL-2.0-only",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "create": "node create-walkthrough-data.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.66.0"
+  }
+}
