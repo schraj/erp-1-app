@@ -37,12 +37,12 @@ unset WALKTHROUGH_PASSWORD
 | Setting | Meaning |
 |---|---|
 | `WALKTHROUGH_PASSWORD` | Required. The password of all six accounts: 8 to 20 characters (legacy's form takes at most 20), not containing a user id, not starting or ending with a space. The script never writes, prints or logs it. |
-| `LEGACY_URL` | The legacy application. Default `http://127.0.0.1:18490`. |
+| `LEGACY_URL` | The legacy application, on `127.0.0.1`. Default `http://127.0.0.1:18490`. |
 | `LEGACY_ADMIN_PASSWORD` | The seeded `admin` password, if it is not the seed's `weberp-admin1`. |
 
 Run it on a freshly reset copy. Run again, it reports "already exists" for each thing that is there and creates
 only what is missing; at the end it signs in once as each account. An account created earlier with another
 password cannot sign in: the script says so, and the cure is to reset the legacy copy and run the script again.
 
-The browser it starts reaches only `127.0.0.1` (and the host of `LEGACY_URL`): every other host is refused, and
-the script fails if a legacy page tried to reach one.
+The browser it starts reaches only `127.0.0.1` (`LEGACY_URL` must point there): every other host is refused,
+and the script fails if a legacy page tried to reach one.

@@ -22,12 +22,15 @@ are decided and are listed in `docs/differences.md` as `approved-change` where a
   Observed: `ConfirmDispatch_Invoice.php:773` `DB_Txn_Begin()` … `:1717` `DB_Txn_Commit()`; `DB_query` rolls
   back and exits on any error (`includes/ConnectDB_mysqli.php:68-93`). Test: integration test that makes the
   n-th write fail and finds no row of that invoice in any table.
+  In legacy the rounding correction of the ledger rows (`EnsureGLEntriesBalance`,
+  `includes/SQL_CommonFunctions.php:345-372`) runs after the commit (`ConfirmDispatch_Invoice.php:1717-1718`),
+  so it is outside the invoice's transaction; the new application writes it inside (S-04.05.07, bug B-88).
 - **QR-02 Placing an order is all or nothing.** The order header, its lines (and any work orders raised for
   it) are written together or not at all. Observed: `DeliveryDetails.php:336-541` (new order),
   `:610-748` (changed order). Test: integration test as QR-01.
 - **QR-03 The ledger balances.** Every invoice's ledger rows sum to zero to the cent, and the receivables,
-  stock and tax rows agree with the invoice's stored totals. Observed: `includes/DateFunctions.php`
-  `EnsureGLEntriesBalance` (via `ConfirmDispatch_Invoice.php`), and the worked invoice in
+  stock and tax rows agree with the invoice's stored totals. Observed: `EnsureGLEntriesBalance`
+  (`includes/SQL_CommonFunctions.php:345-372`, called after the commit at `ConfirmDispatch_Invoice.php:1718`), and the worked invoice in
   `knowledge/features/invoice-postings.md`. Test: unit test of the posting rules; parity read of `gltrans`.
 - **QR-04 Amounts agree to the cent.** Stored invoice totals and tax totals are rounded to the currency's
   decimal places; every amount a page shows or a table stores in the slice agrees with legacy's to the cent.
@@ -46,6 +49,9 @@ are decided and are listed in `docs/differences.md` as `approved-change` where a
 - **QR-07 Two orders in two browser tabs do not mix.** One person can have more than one order in progress at
   once without lines of one reaching the other. Observed: the `identifier` key of the session cart
   (`knowledge/cross-cutting/conventions.md`, Shape). Test: E2E with two tabs.
+  Under legacy's fixed clock every new order gets the same identifier, so two tabs started at the same moment
+  share one order (S-02.01.10, bug B-146); legacy therefore cannot show this, and it is held by a test of the
+  new application only.
 - **QR-08 A database failure stops the request.** On a database error the request ends, the work in its
   transaction is rolled back and the person sees an error. Observed: `includes/ConnectDB_mysqli.php:68-93`
   (legacy also prints the database's error text, `:76`). Test: integration test with the database stopped.

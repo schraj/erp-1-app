@@ -1081,7 +1081,7 @@ the rows where your mark differs from the class given will be reported to you, w
 | 1 | Where a person lands after signing in | S-01.01.10 / 1 | After signing in the person lands on the main menu. | |
 | 2 | Who is mailed when a user is locked out | S-01.02.04 / 1 | When a user id is blocked and config.php `$SysAdminEmail` is not empty (seed `admin@example.invalid`), one mail is sent from that address to that address. | |
 | 3 | Whether the sign-in page reports the result of sending the lockout mail | S-01.02.04 / 5b | The result message of the send is not shown on the sign-in pages. | |
-| 4 | How the browser is told to cache the sign-in form | S-01.03.10 / 2 | The sign-in form is sent with `Cache-Control: no-store, no-cache, must-revalidate`, `Pragma: no-cache` and an `Expires` date in the past (PHP's session defaults). | |
+| 4 | How the browser is told to cache the sign-in form | S-01.03.10 / 2 | The sign-in form is sent with `Cache-Control: no-store, no-cache, must-revalidate`, `Pragma: no-cache` and an `Expires` date in the past. | |
 | 5 | What extra links some users get in the page header | S-01.04.03 / 2 | Users whose role holds more than one token also get a manual link (context help for the page) and the list of their favourite pages (S-01.04.04). | |
 | 6 | When a changed password takes effect | S-01.04.11 / 3 | The new password applies from the next sign-in; the current session goes on. | |
 | 7 | How long the audit trail is kept | S-01.05.04 / 2 | With `DB_Maintenance` 0 (seed) audit rows are never deleted. | |

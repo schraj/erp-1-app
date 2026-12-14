@@ -50,8 +50,9 @@ if (PASSWORD.length > 20) fail('WALKTHROUGH_PASSWORD must be at most 20 characte
 if (USERS.some((u) => PASSWORD.includes(u.id))) fail('WALKTHROUGH_PASSWORD must not contain a user id: legacy refuses that.');
 if (/^\s|\s$/.test(PASSWORD)) fail('WALKTHROUGH_PASSWORD must not start or end with a space.');
 
-const legacyHost = new URL(BASE).hostname;
-const allowedHosts = new Set(['127.0.0.1', legacyHost]);
+// The legacy copy answers only on this machine; the browser below resolves no other host.
+if (new URL(BASE).hostname !== '127.0.0.1') fail('LEGACY_URL must point at 127.0.0.1 (the legacy copy on this machine).');
+const allowedHosts = new Set(['127.0.0.1']);
 const foreign = new Set();
 
 // Never let the password reach the terminal, even inside an error message.

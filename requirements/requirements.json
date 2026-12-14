@@ -90,7 +90,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/evidence/run1/01-after-login.txt"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/evidence/run1/01-after-login.txt"
                 },
                 {
                   "kind": "doc",
@@ -106,7 +106,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-01/probe/out/log-b.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-01/probe/out/log-b.txt"
                 }
               ],
               "confidence": "high",
@@ -170,19 +170,19 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-01/probe/out/log.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-01/probe/out/log.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-01/probe/out/log-b.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-01/probe/out/log-b.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-01/probe/out/A/03-get-index-after-failed.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-01/probe/out/A/03-get-index-after-failed.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-01/probe/out/D/01-logout-after-failed.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-01/probe/out/D/01-logout-after-failed.txt"
                 },
                 {
                   "kind": "system",
@@ -297,7 +297,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-01/probe/out/log.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-01/probe/out/log.txt"
                 }
               ],
               "confidence": "high",
@@ -340,7 +340,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/seed/config.php"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/seed/config.php"
                 }
               ],
               "confidence": "medium",
@@ -411,11 +411,11 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-01/probe/out/set-cookie-headers.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-01/probe/out/set-cookie-headers.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-01/probe/out/log.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-01/probe/out/log.txt"
                 }
               ],
               "confidence": "high",
@@ -456,15 +456,15 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-01/probe/out/log-b.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-01/probe/out/log-b.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-01/probe/out/E/01-deeplink-before-signin.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-01/probe/out/E/01-deeplink-before-signin.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/evidence/run1/01-after-login.txt"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/evidence/run1/01-after-login.txt"
                 }
               ],
               "confidence": "high",
@@ -630,7 +630,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/seed/config.php"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/seed/config.php"
                 },
                 {
                   "kind": "code",
@@ -842,15 +842,15 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-01/probe/out/C/post-no-formid.html"
+                  "ref": "erp-1-notes:records/evidence/review-E-01/probe/out/C/post-no-formid.html"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-01/probe/out/C/post-no-formid-gltrans.html"
+                  "ref": "erp-1-notes:records/evidence/review-E-01/probe/out/C/post-no-formid-gltrans.html"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-01/probe/out/C/post-companynamefield.html"
+                  "ref": "erp-1-notes:records/evidence/review-E-01/probe/out/C/post-companynamefield.html"
                 }
               ],
               "confidence": "high",
@@ -1064,11 +1064,11 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-01/probe/out/log.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-01/probe/out/log.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-01/probe/out/set-cookie-headers.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-01/probe/out/set-cookie-headers.txt"
                 }
               ],
               "confidence": "high",
@@ -1110,7 +1110,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/evidence/run1/01-after-login.txt"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/evidence/run1/01-after-login.txt"
                 }
               ],
               "confidence": "high",
@@ -1147,7 +1147,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/evidence/run1/01-after-login.txt"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/evidence/run1/01-after-login.txt"
                 }
               ],
               "confidence": "high",
@@ -1184,7 +1184,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/evidence/run1/01-after-login.txt"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/evidence/run1/01-after-login.txt"
                 },
                 {
                   "kind": "code",
@@ -1192,7 +1192,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-01/probe/out/A/03-get-index-after-failed.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-01/probe/out/A/03-get-index-after-failed.txt"
                 }
               ],
               "confidence": "high",
@@ -1327,7 +1327,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-01/probe/out/C/user-settings.html"
+                  "ref": "erp-1-notes:records/evidence/review-E-01/probe/out/C/user-settings.html"
                 },
                 {
                   "kind": "doc",
@@ -1517,7 +1517,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/seed/config.php"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/seed/config.php"
                 },
                 {
                   "kind": "system",
@@ -1764,7 +1764,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/README.md"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/README.md"
                 }
               ],
               "confidence": "medium",
@@ -1829,7 +1829,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/seed/config.php"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/seed/config.php"
                 }
               ],
               "confidence": "high",
@@ -1995,7 +1995,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/web/Dockerfile"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/web/Dockerfile"
                 }
               ],
               "confidence": "high",
@@ -2075,7 +2075,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-02/probe/r1/01-cust-search.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-02/probe/r1/01-cust-search.txt"
                 }
               ],
               "confidence": "high",
@@ -2300,7 +2300,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/evidence/run1/03-customer-selected.txt"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/evidence/run1/03-customer-selected.txt"
                 }
               ],
               "confidence": "high",
@@ -2336,7 +2336,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/evidence/run1/05-delivery-details.txt"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/evidence/run1/05-delivery-details.txt"
                 }
               ],
               "confidence": "high",
@@ -2408,11 +2408,11 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-02/probe/r2/02-A-after-B-new.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-02/probe/r2/02-A-after-B-new.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-02/probe/r2/B-quick-empty-qty.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-02/probe/r2/B-quick-empty-qty.txt"
                 }
               ],
               "confidence": "medium",
@@ -2460,7 +2460,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-02/probe/r1/05-both-texts.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-02/probe/r1/05-both-texts.txt"
                 }
               ],
               "confidence": "high",
@@ -2534,7 +2534,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-02/probe/r1/03-single-hit.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-02/probe/r1/03-single-hit.txt"
                 }
               ],
               "confidence": "high",
@@ -2575,7 +2575,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-02/probe/r1/07-quick-entry.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-02/probe/r1/07-quick-entry.txt"
                 }
               ],
               "confidence": "high",
@@ -2767,7 +2767,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/evidence/run1/order.diff"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/evidence/run1/order.diff"
                 },
                 {
                   "kind": "system",
@@ -2894,7 +2894,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/evidence/run1/04-line-entered.txt"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/evidence/run1/04-line-entered.txt"
                 }
               ],
               "confidence": "high",
@@ -2959,11 +2959,11 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-02/probe/r1/07-quick-entry.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-02/probe/r1/07-quick-entry.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-02/probe/r2/B-quick-empty-qty.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-02/probe/r2/B-quick-empty-qty.txt"
                 }
               ],
               "confidence": "high",
@@ -3087,15 +3087,15 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/evidence/run1/04-line-entered.txt"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/evidence/run1/04-line-entered.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/evidence/run1/05-delivery-details.txt"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/evidence/run1/05-delivery-details.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/evidence/run1/order.diff"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/evidence/run1/order.diff"
                 }
               ],
               "confidence": "high",
@@ -3379,7 +3379,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-02/probe/r1/04-qty10.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-02/probe/r1/04-qty10.txt"
                 }
               ],
               "confidence": "high",
@@ -3482,7 +3482,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/evidence/run1/05-delivery-details.txt"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/evidence/run1/05-delivery-details.txt"
                 },
                 {
                   "kind": "code",
@@ -3523,7 +3523,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/evidence/run1/order.diff"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/evidence/run1/order.diff"
                 }
               ],
               "confidence": "high",
@@ -3556,7 +3556,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/evidence/run1/order.diff"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/evidence/run1/order.diff"
                 },
                 {
                   "kind": "code",
@@ -3564,7 +3564,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-02/probe/r1/09-delivery.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-02/probe/r1/09-delivery.txt"
                 }
               ],
               "confidence": "high",
@@ -3605,7 +3605,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-02/probe/r1/09-delivery.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-02/probe/r1/09-delivery.txt"
                 }
               ],
               "confidence": "high",
@@ -3806,7 +3806,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/evidence/run1/order.diff"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/evidence/run1/order.diff"
                 }
               ],
               "confidence": "high",
@@ -3829,7 +3829,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/evidence/run1/order.diff"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/evidence/run1/order.diff"
                 }
               ],
               "confidence": "high",
@@ -3861,7 +3861,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/evidence/run1/06-order-placed.txt"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/evidence/run1/06-order-placed.txt"
                 },
                 {
                   "kind": "system",
@@ -4442,11 +4442,11 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/02-sso-first-visit.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/02-sso-first-visit.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/08-sso-ordno-2-typed.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/08-sso-ordno-2-typed.txt"
                 },
                 {
                   "kind": "system",
@@ -4503,7 +4503,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/evidence/run1/order.diff"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/evidence/run1/order.diff"
                 },
                 {
                   "kind": "system",
@@ -4511,23 +4511,23 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/03-sso-main-defaults.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/03-sso-main-defaults.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/04-sso-main-due-dec.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/04-sso-main-due-dec.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/07-sso-main-orderdate-after.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/07-sso-main-orderdate-after.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/25-sso-empty-duefrom.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/25-sso-empty-duefrom.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/26-sso-empty-orderto.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/26-sso-empty-orderto.txt"
                 }
               ],
               "confidence": "high",
@@ -4580,11 +4580,11 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/05-sso-main-quotes-due-dec.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/05-sso-main-quotes-due-dec.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/06-sso-main-overdue.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/06-sso-main-overdue.txt"
                 },
                 {
                   "kind": "system",
@@ -4638,31 +4638,31 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/08-sso-ordno-2-typed.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/08-sso-ordno-2-typed.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/09-sso-ordno-2-typed-other-date.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/09-sso-ordno-2-typed-other-date.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/10-sso-ordno-1-completed.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/10-sso-ordno-1-completed.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/11-sso-ordno-3-orders-mode.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/11-sso-ordno-3-orders-mode.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/12-sso-ordno-abc.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/12-sso-ordno-abc.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/13-sso-get-ordno-2.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/13-sso-get-ordno-2.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/14-sso-get-ordno-3-quotes.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/14-sso-get-ordno-3-quotes.txt"
                 }
               ],
               "confidence": "high",
@@ -4698,11 +4698,11 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/15-sso-ref-part.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/15-sso-ref-part.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/16-sso-ref-full.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/16-sso-ref-full.txt"
                 }
               ],
               "confidence": "high",
@@ -4756,19 +4756,19 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/17-sso-get-customer.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/17-sso-get-customer.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/18-sso-customer-main-dec.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/18-sso-customer-main-dec.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/19-sso-get-item.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/19-sso-get-item.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/20-sso-item-main-dec.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/20-sso-item-main-dec.txt"
                 }
               ],
               "confidence": "high",
@@ -4808,15 +4808,15 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/21-sso-itemsearch-FOOD.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/21-sso-itemsearch-FOOD.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/24-sso-itemsearch-kw-and-code.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/24-sso-itemsearch-kw-and-code.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r3/01-sso-itemlist.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r3/01-sso-itemlist.txt"
                 },
                 {
                   "kind": "system",
@@ -4885,15 +4885,15 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/04-sso-main-due-dec.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/04-sso-main-due-dec.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/20-sso-item-main-dec.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/20-sso-item-main-dec.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/22-sso-itemsearch-one-match.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/22-sso-itemsearch-one-match.txt"
                 },
                 {
                   "kind": "system",
@@ -4949,7 +4949,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r2/sso-get-ordno-2.html"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r2/sso-get-ordno-2.html"
                 },
                 {
                   "kind": "system",
@@ -4989,7 +4989,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/05-sso-main-quotes-due-dec.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/05-sso-main-quotes-due-dec.txt"
                 }
               ],
               "confidence": "high",
@@ -5047,27 +5047,27 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r3/02-sso-item-picked.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r3/02-sso-item-picked.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r3/03-sso-item-picked-search-again.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r3/03-sso-item-picked-search-again.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r3/04-sso-single-match.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r3/04-sso-single-match.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r3/05-sso-single-match-search-again.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r3/05-sso-single-match-search-again.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/22-sso-itemsearch-one-match.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/22-sso-itemsearch-one-match.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/23-sso-itemsearch-no-match.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/23-sso-itemsearch-no-match.txt"
                 }
               ],
               "confidence": "high",
@@ -5151,11 +5151,11 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/28-od-1.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/28-od-1.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/29-od-2.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/29-od-2.txt"
                 }
               ],
               "confidence": "high",
@@ -5186,15 +5186,15 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/evidence/run1/invoice.diff"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/evidence/run1/invoice.diff"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/28-od-1.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/28-od-1.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/29-od-2.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/29-od-2.txt"
                 },
                 {
                   "kind": "db",
@@ -5230,7 +5230,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/29-od-2.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/29-od-2.txt"
                 },
                 {
                   "kind": "db",
@@ -5265,15 +5265,15 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/31-od-999.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/31-od-999.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/32-od-abc.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/32-od-abc.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/33-od-none.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/33-od-none.txt"
                 }
               ],
               "confidence": "high",
@@ -5304,7 +5304,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/30-od-3.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/30-od-3.txt"
                 }
               ],
               "confidence": "high",
@@ -5490,7 +5490,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/evidence/run1/invoice.diff"
+                  "ref": "erp-1-notes:records/evidence/legacy-env/evidence/run1/invoice.diff"
                 }
               ],
               "confidence": "high",
@@ -8552,15 +8552,15 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/01-ci-no-customer.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/01-ci-no-customer.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/40-ci-unknown.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/40-ci-unknown.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/41-ci-session-customer.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/41-ci-session-customer.txt"
                 }
               ],
               "confidence": "high",
@@ -8661,7 +8661,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/34-ci-cust007.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/34-ci-cust007.txt"
                 },
                 {
                   "kind": "db",
@@ -8699,11 +8699,11 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/34-ci-cust007.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/34-ci-cust007.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r3/06-ci-cust006-nil.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r3/06-ci-cust006-nil.txt"
                 }
               ],
               "confidence": "high",
@@ -8735,7 +8735,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/34-ci-cust007.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/34-ci-cust007.txt"
                 }
               ],
               "confidence": "high",
@@ -8772,15 +8772,15 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/34-ci-cust007.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/34-ci-cust007.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/35-ci-after-10dec.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/35-ci-after-10dec.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/38-ci-link-date.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/38-ci-link-date.txt"
                 }
               ],
               "confidence": "high",
@@ -8808,11 +8808,11 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/36-ci-status-1.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/36-ci-status-1.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/37-ci-status-0.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/37-ci-status-0.txt"
                 }
               ],
               "confidence": "high",
@@ -8851,7 +8851,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/34-ci-cust007.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/34-ci-cust007.txt"
                 },
                 {
                   "kind": "db",
@@ -8897,7 +8897,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r2/ci-cust007.html"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r2/ci-cust007.html"
                 },
                 {
                   "kind": "system",
@@ -8985,15 +8985,15 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/44-gl-TypeID_10_TransNo_99.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/44-gl-TypeID_10_TransNo_99.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/45-gl-TypeID_999_TransNo_1.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/45-gl-TypeID_999_TransNo_1.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/46-gl-none.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/46-gl-none.txt"
                 },
                 {
                   "kind": "system",
@@ -9038,7 +9038,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/42-gl-TypeID_10_TransNo_1.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/42-gl-TypeID_10_TransNo_1.txt"
                 },
                 {
                   "kind": "db",
@@ -9073,11 +9073,11 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/42-gl-TypeID_10_TransNo_1.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/42-gl-TypeID_10_TransNo_1.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/43-gl-TypeID_10_TransNo_2.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/43-gl-TypeID_10_TransNo_2.txt"
                 }
               ],
               "confidence": "high",
@@ -9111,7 +9111,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/42-gl-TypeID_10_TransNo_1.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/42-gl-TypeID_10_TransNo_1.txt"
                 }
               ],
               "confidence": "high",
@@ -9140,7 +9140,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/42-gl-TypeID_10_TransNo_1.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/42-gl-TypeID_10_TransNo_1.txt"
                 },
                 {
                   "kind": "db",
@@ -9184,19 +9184,19 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/50-sm-get-offc-lower.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/50-sm-get-offc-lower.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/51-sm-unknown.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/51-sm-unknown.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/52-sm-none.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/52-sm-none.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r2/sm-get-food2.html"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r2/sm-get-food2.html"
                 }
               ],
               "confidence": "high",
@@ -9236,11 +9236,11 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/47-sm-get-food2.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/47-sm-get-food2.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r2/sm-get-food2.html"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r2/sm-get-food2.html"
                 }
               ],
               "confidence": "medium",
@@ -9275,11 +9275,11 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/48-sm-food2-main.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/48-sm-food2-main.txt"
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/49-sm-food2-main-after10.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/49-sm-food2-main-after10.txt"
                 }
               ],
               "confidence": "high",
@@ -9312,7 +9312,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/48-sm-food2-main.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/48-sm-food2-main.txt"
                 }
               ],
               "confidence": "high",
@@ -9344,7 +9344,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r2/sm-get-food2.html"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r2/sm-get-food2.html"
                 },
                 {
                   "kind": "code",
@@ -9393,7 +9393,7 @@
                 },
                 {
                   "kind": "system",
-                  "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/48-sm-food2-main.txt"
+                  "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/48-sm-food2-main.txt"
                 }
               ],
               "confidence": "high",
@@ -10382,7 +10382,7 @@
         },
         {
           "kind": "system",
-          "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/evidence/run1/order.diff"
+          "ref": "erp-1-notes:records/evidence/legacy-env/evidence/run1/order.diff"
         },
         {
           "kind": "db",
@@ -10636,7 +10636,7 @@
         },
         {
           "kind": "system",
-          "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/evidence/run1/order.diff"
+          "ref": "erp-1-notes:records/evidence/legacy-env/evidence/run1/order.diff"
         }
       ],
       "blocks": [
@@ -11391,7 +11391,7 @@
         },
         {
           "kind": "system",
-          "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-01/probe/out/C/post-companynamefield.html"
+          "ref": "erp-1-notes:records/evidence/review-E-01/probe/out/C/post-companynamefield.html"
         }
       ],
       "reproduction": "Post to any page without FormID but with CompanyNameField=weberp: the page processes the post. Seen 2026-12-14: a POST to index.php without FormID is refused (\"Error in form verification\"); the same POST with CompanyNameField=weberp shows the main menu."
@@ -11449,7 +11449,7 @@
         },
         {
           "kind": "system",
-          "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/evidence/run1/01-after-login.txt"
+          "ref": "erp-1-notes:records/evidence/legacy-env/evidence/run1/01-after-login.txt"
         }
       ],
       "reproduction": "Open the main menu: both report sections read 'There are no reports to show!'."
@@ -11612,11 +11612,11 @@
         },
         {
           "kind": "system",
-          "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-01/probe/out/log.txt"
+          "ref": "erp-1-notes:records/evidence/review-E-01/probe/out/log.txt"
         },
         {
           "kind": "system",
-          "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-01/probe/out/log-b.txt"
+          "ref": "erp-1-notes:records/evidence/review-E-01/probe/out/log-b.txt"
         }
       ],
       "reproduction": "Fresh browser: sign in with an unknown user id (erp-1-rev-e01-nouser); then open /index.php, any page, or /Logout.php: 'Account Error Report' each time. Run 2026-12-14 (probe in erp-1-review-E-01/probe). High: one mistyped password breaks sign-in for the rest of the browser session."
@@ -11818,7 +11818,7 @@
         },
         {
           "kind": "system",
-          "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/evidence/run1/order.diff"
+          "ref": "erp-1-notes:records/evidence/legacy-env/evidence/run1/order.diff"
         },
         {
           "kind": "db",
@@ -12495,7 +12495,7 @@
         },
         {
           "kind": "system",
-          "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-legacy-env/evidence/run1/invoice.diff"
+          "ref": "erp-1-notes:records/evidence/legacy-env/evidence/run1/invoice.diff"
         }
       ],
       "reproduction": "Enter two orders, search the inquiry by date: both show Order Total 0.00."
@@ -14029,7 +14029,7 @@
         },
         {
           "kind": "system",
-          "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-02/probe/r2/B-quick-empty-qty.txt"
+          "ref": "erp-1-notes:records/evidence/review-E-02/probe/r2/B-quick-empty-qty.txt"
         }
       ],
       "reproduction": "Seen 2026-12-14: start an order for CUST111/BR2, Use Quick Entry, type FOOD-0004 with no quantity, press Quick Entry: the page shows only the order heading."
@@ -14048,7 +14048,7 @@
         },
         {
           "kind": "system",
-          "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r3/01-sso-itemlist.txt"
+          "ref": "erp-1-notes:records/evidence/review-E-03-05/r3/01-sso-itemlist.txt"
         },
         {
           "kind": "system",
@@ -14079,7 +14079,7 @@
         },
         {
           "kind": "system",
-          "ref": "/Volumes/Jeremy SSD/arm-workspaces/erp-1-review-E-03-05/r1/01-ci-no-customer.txt"
+          "ref": "erp-1-notes:records/evidence/review-E-03-05/r1/01-ci-no-customer.txt"
         }
       ],
       "reproduction": "Sign in as admin and open CustomerInquiry.php directly (no CustomerID): an empty account titled \"Customer:  -\" shows, not the prompt."
